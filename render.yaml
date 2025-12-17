@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mrms-radar
+    env: docker
+    plan: free
+    autoDeploy: true
